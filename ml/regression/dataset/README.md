@@ -1,0 +1,1 @@
+Optional historical CSV requires columns: crop_type, vehicle_type, quality, quantity, vehicle_capacity, moisture, waiting_vehicles, available_bays, bay_capacity, duration_minutes. `train.py` generates a labeled synthetic dataset when `--csv` is omitted. Its metrics are demonstration-only and must not be represented as real-world accuracy.

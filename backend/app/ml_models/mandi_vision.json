@@ -1,0 +1,157 @@
+{
+  "version": "mobilenetv3-twohead-v1",
+  "input": "RGB 224x224, ImageNet normalization",
+  "crops": [
+    "bajra",
+    "banana",
+    "brinjal",
+    "cabbage",
+    "capsicum",
+    "cauliflower",
+    "chilli",
+    "cotton",
+    "cucumber",
+    "garlic",
+    "ginger",
+    "gram",
+    "jowar",
+    "jute",
+    "maize",
+    "mango",
+    "moong",
+    "mustard",
+    "not_crop",
+    "onion",
+    "peas",
+    "pomegranate",
+    "potato",
+    "rice",
+    "soybean",
+    "sugarcane",
+    "sunflower",
+    "tomato",
+    "wheat"
+  ],
+  "quality_classes": [
+    "Good",
+    "Medium",
+    "Poor"
+  ],
+  "quality_applies_to": [
+    "wheat"
+  ],
+  "not_crop_label": "not_crop",
+  "crop_confidence_threshold": 0.7,
+  "metrics": {
+    "split_method": "grouped by source photo and perceptual hash; no group crosses a split",
+    "crop": {
+      "test_images": 445,
+      "accuracy": 0.8831,
+      "macro_f1": 0.8651,
+      "per_class_f1": {
+        "bajra": 0.727,
+        "banana": 0.889,
+        "brinjal": 0.909,
+        "cabbage": 1.0,
+        "capsicum": 0.941,
+        "cauliflower": 1.0,
+        "chilli": 0.903,
+        "cotton": 0.889,
+        "cucumber": 0.828,
+        "garlic": 0.833,
+        "ginger": 1.0,
+        "gram": 0.8,
+        "jowar": 0.857,
+        "jute": 0.889,
+        "maize": 0.8,
+        "mango": 0.842,
+        "moong": 0.462,
+        "mustard": 0.8,
+        "not_crop": 0.987,
+        "onion": 0.87,
+        "peas": 0.897,
+        "pomegranate": 0.857,
+        "potato": 0.917,
+        "rice": 0.786,
+        "soybean": 0.788,
+        "sugarcane": 0.87,
+        "sunflower": 1.0,
+        "tomato": 0.919,
+        "wheat": 0.829
+      },
+      "per_class_support": {
+        "bajra": 5,
+        "banana": 14,
+        "brinjal": 11,
+        "cabbage": 12,
+        "capsicum": 25,
+        "cauliflower": 11,
+        "chilli": 16,
+        "cotton": 4,
+        "cucumber": 17,
+        "garlic": 13,
+        "ginger": 9,
+        "gram": 3,
+        "jowar": 4,
+        "jute": 15,
+        "maize": 37,
+        "mango": 11,
+        "moong": 3,
+        "mustard": 3,
+        "not_crop": 75,
+        "onion": 12,
+        "peas": 13,
+        "pomegranate": 11,
+        "potato": 11,
+        "rice": 12,
+        "soybean": 17,
+        "sugarcane": 13,
+        "sunflower": 3,
+        "tomato": 17,
+        "wheat": 48
+      }
+    },
+    "quality": {
+      "test_images": 669,
+      "accuracy": 0.8954,
+      "macro_f1": 0.5908,
+      "per_class": {
+        "Good": {
+          "precision": 0.983,
+          "recall": 0.877,
+          "f1-score": 0.927,
+          "support": 465.0
+        },
+        "Medium": {
+          "precision": 0.752,
+          "recall": 0.965,
+          "f1-score": 0.845,
+          "support": 198.0
+        },
+        "Poor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          408,
+          57,
+          0
+        ],
+        [
+          7,
+          191,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ]
+    }
+  }
+}

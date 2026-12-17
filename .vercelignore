@@ -1,0 +1,15 @@
+ml/
+backend/tests/
+backend/alembic/
+backend/alembic.ini
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+_original_v1_backup.tar.gz
+docker-compose.yml
+.claude/
+.vscode/
+*.md
+deployment-credentials.txt
+.env.local
+.env

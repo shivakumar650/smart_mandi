@@ -1,0 +1,18 @@
+{
+  "version": "rf-onnx-v2",
+  "training_data_source": "synthetic_demo",
+  "metrics": {
+    "random_forest": {
+      "mae": 2.886,
+      "rmse": 3.638,
+      "r2": 0.876
+    },
+    "mean_baseline": {
+      "mae": 8.377,
+      "rmse": 10.35,
+      "r2": -0.003
+    },
+    "test_rows": 400,
+    "note": "Synthetic data: these scores do not describe real-world accuracy."
+  }
+}

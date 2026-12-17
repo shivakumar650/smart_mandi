@@ -1,0 +1,10 @@
+fastapi==0.115.12
+SQLAlchemy==2.0.40
+psycopg[binary]==3.2.6
+pydantic-settings==2.16.2
+PyJWT==2.15.1
+pwdlib[argon2]==0.3.1
+Pillow==13.0.0
+python-multipart==0.0.33
+numpy==2.5.4
+onnxruntime==1.31.1

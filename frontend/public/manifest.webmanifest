@@ -1,0 +1,10 @@
+{
+  "name": "Smart Mandi",
+  "short_name": "Mandi",
+  "description": "Fair, transparent queueing for mandis",
+  "start_url": "/farmer",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#1f3a2d",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

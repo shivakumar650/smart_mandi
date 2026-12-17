@@ -1,0 +1,20 @@
+services:
+  db:
+    environment:
+      POSTGRES_DB: smart_mandi_e2e
+      POSTGRES_USER: mandi_e2e
+      POSTGRES_PASSWORD: e2e-only-password
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mandi_e2e -d smart_mandi_e2e"]
+
+  backend:
+    environment:
+      APP_ENV: development
+      CORS_ORIGINS: http://127.0.0.1:4173
+      DATABASE_URL: postgresql+psycopg://mandi_e2e:e2e-only-password@db:5432/smart_mandi_e2e
+      DEMO_TOOLS: "false"
+      JWT_SECRET_KEY: e2e-only-jwt-secret-not-for-real-deployments-12345
+      OPERATOR_EMAIL: operator@example.test
+      OPERATOR_PASSWORD: e2e-operator-password
+      PUBLIC_APP_URL: http://127.0.0.1:4173
+      WHATSAPP_ENABLED: "false"
